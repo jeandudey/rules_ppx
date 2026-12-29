@@ -298,7 +298,6 @@ ppx_transform = rule(
     # cfg = toolchain_in_transition,
     fragments = ["platform"],
     host_fragments = ["platform"],
-    incompatible_use_toolchain_transition = True,
     # cfg     = module_in_transition,
     # provides = [PpxModuleMarker],
     toolchains = ["@rules_ocaml//toolchain/type:std",
